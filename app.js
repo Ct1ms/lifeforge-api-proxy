@@ -20,4 +20,4 @@ router.use('/', createProxyMiddleware({
 
 app.use('/', router);
 
-app.listen(port, () => console.log(`Proxy server listening on port ${port}!`));
+app.listen(port, '0.0.0.0', () => console.log(`Proxy server listening on port ${port}!`));
